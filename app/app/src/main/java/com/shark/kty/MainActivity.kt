@@ -3174,6 +3174,7 @@ class MainActivity : ComponentActivity() {
         SUKISU("SukiSU Ultra", "com.sukisu.ultra", "sukisu"),
         YUKISU("YukiSU", "org.rouyashiki.yukisu", "yukisu"),
         NOVA("SukiSU Nova", "com.sukisu.nova", "nova"),
+        ZSU("ZSU Root Manager", "bgghzr.zhflaf.oofnyv", "zsu"),
         DYNAMIC("Dynamic Switching", "me.weishu.kernelsu", "kernelsu")
     }
 
